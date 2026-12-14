@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-Hant">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>北科覓食</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <div id="app">
+    <header>
+      <svg class="logo" viewBox="0 0 64 64" width="36" height="36" aria-hidden="true"
+        xmlns="http://www.w3.org/2000/svg">
+        <rect width="64" height="64" rx="18" fill="#FED46E" />
+        <path d="M32 9c-6.9 0-12.5 5.4-12.5 12.1 0 8.4 12.5 18.4 12.5 18.4s12.5-10 12.5-18.4C44.5 14.4 38.9 9 32 9z"
+          fill="#86A845" />
+        <circle cx="32" cy="21.5" r="5" fill="#FFF9EB" />
+        <path d="M10 35.5h44c0 11.6-9.4 19-22 19s-22-7.4-22-19z" fill="#4B5143" />
+        <rect x="8" y="32.5" width="48" height="5" rx="2.5" fill="#FAC240" />
+        <rect x="24" y="53" width="16" height="4" rx="2" fill="#4B5143" />
+      </svg>
+      <h1>NTUT 北科覓食</h1>
+      <button class="bell" id="bell" aria-label="通知中心"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+          stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M6 9a6 6 0 0112 0c0 6 2 7 2 7H4s2-1 2-7z" />
+          <path d="M10 20a2 2 0 004 0" />
+        </svg><span class="bd" hidden></span></button>
+      <button class="who" id="who" aria-label="前往個人頁面"></button>
+    </header>
+    <main id="main"></main>
+    <button class="fab" id="fab" aria-label="開啟 AI 美食助理"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z" />
+        <path d="M19 15l.8 2 2 .8-2 .8L19 20.6l-.8-2-2-.8 2-.8z" />
+      </svg></button>
+    <nav id="nav" aria-label="主要導航"></nav>
+    <div id="layer"></div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/photos.js"></script>
+  <script src="js/app.js"></script>
+</body>
+
+</html>

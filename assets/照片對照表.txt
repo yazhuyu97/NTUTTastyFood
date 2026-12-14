@@ -1,0 +1,52 @@
+北科覓食 照片對照表
+
+把照片放進 assets/images/ 的對應資料夾，檔名照下表取（副檔名可用 jpg、jpeg、png、webp，請用小寫），重新整理頁面就會顯示。
+沒有放的店家會維持原本的色塊。菜單照要連號（1、2、3…），中間缺號後面的就不會顯示。
+
+編號 | 店名 | 類別 | 招牌餐點 | 餐點照 | 店面照 | 菜單照資料夾
+------------------------------------------------------------------------------------------
+R01 | 喬喜蛋炒飯專賣店 | 飯類 | 番茄高麗菜蛋炒飯 | food/R01.jpg | store/R01.jpg | menu/R01/（1.jpg、2.jpg…）
+R02 | 濟南牛肉麵 | 牛肉麵 | 紅燒牛肉麵 | food/R02.jpg | store/R02.jpg | menu/R02/（1.jpg、2.jpg…）
+R03 | JELLYJELLY 慢工烘焙 | 甜點 | 茉莉花奶綠蛋糕 | food/R03.jpg | store/R03.jpg | menu/R03/（1.jpg、2.jpg…）
+R04 | 悄悄好食 | 早餐 | 泰奶司康 | food/R04.jpg | store/R04.jpg | menu/R04/（1.jpg、2.jpg…）
+R05 | 光華垃圾麵 | 台式小吃 | 垃圾麵 | food/R05.jpg | store/R05.jpg | menu/R05/（1.jpg、2.jpg…）
+R06 | 藍記麻辣火鍋 | 火鍋 | 麻辣火鍋 | food/R06.jpg | store/R06.jpg | menu/R06/（1.jpg、2.jpg…）
+R07 | 溫咖哩 | 咖哩 | 海陸豐盛號咖哩 | food/R07.jpg | store/R07.jpg | menu/R07/（1.jpg、2.jpg…）
+R08 | 小巷小象 | 飲料 | 芋頭牛奶 | food/R08.jpg | store/R08.jpg | menu/R08/（1.jpg、2.jpg…）
+R09 | 七十二牛肉麵 | 牛肉麵 | 紅燒牛肉麵 | food/R09.jpg | store/R09.jpg | menu/R09/（1.jpg、2.jpg…）
+R10 | 老張牛肉麵 | 牛肉麵 | 滷牛肉麵 | food/R10.jpg | store/R10.jpg | menu/R10/（1.jpg、2.jpg…）
+R11 | 玖伍牛肉麵 | 牛肉麵 | 牛肉麵 | food/R11.jpg | store/R11.jpg | menu/R11/（1.jpg、2.jpg…）
+R12 | 湯神牛肉麵 | 牛肉麵 | 牛肉麵 | food/R12.jpg | store/R12.jpg | menu/R12/（1.jpg、2.jpg…）
+R13 | 高家涼麵 | 麵食 | 涼麵 | food/R13.jpg | store/R13.jpg | menu/R13/（1.jpg、2.jpg…）
+R14 | 老德記手工拉麵店 | 麵食 | 手工拉麵 | food/R14.jpg | store/R14.jpg | menu/R14/（1.jpg、2.jpg…）
+R15 | Noodlemix 禮面作 | 麵食 | 豆漿蛤蜊炸彈湯麵 | food/R15.jpg | store/R15.jpg | menu/R15/（1.jpg、2.jpg…）
+R16 | 老魏四川擔擔麵 | 麵食 | 擔擔麵 | food/R16.jpg | store/R16.jpg | menu/R16/（1.jpg、2.jpg…）
+R17 | 巧之味手工水餃 | 水餃包點 | 干貝水餃 | food/R17.jpg | store/R17.jpg | menu/R17/（1.jpg、2.jpg…）
+R18 | 詠豐堂 | 水餃包點 | 小籠湯包 | food/R18.jpg | store/R18.jpg | menu/R18/（1.jpg、2.jpg…）
+R19 | 濟南鮮 | 水餃包點 | 小籠包 | food/R19.jpg | store/R19.jpg | menu/R19/（1.jpg、2.jpg…）
+R20 | 黃河蜀魚館 | 台式小吃 | 韭菜盒子 | food/R20.jpg | store/R20.jpg | menu/R20/（1.jpg、2.jpg…）
+R21 | 御膳品水煎包 | 台式小吃 | 水煎包 | food/R21.jpg | store/R21.jpg | menu/R21/（1.jpg、2.jpg…）
+R22 | 排隊水煎包 | 台式小吃 | 水煎包 | food/R22.jpg | store/R22.jpg | menu/R22/（1.jpg、2.jpg…）
+R23 | 光華紅豆餅 | 甜點 | 紅豆餅 | food/R23.jpg | store/R23.jpg | menu/R23/（1.jpg、2.jpg…）
+R24 | 咖食堂 | 咖哩 | 咖哩飯 | food/R24.jpg | store/R24.jpg | menu/R24/（1.jpg、2.jpg…）
+R25 | 新美香咖哩 | 咖哩 | 咖哩飯 | food/R25.jpg | store/R25.jpg | menu/R25/（1.jpg、2.jpg…）
+R26 | 芝生食堂 忠孝新生店 | 日式料理 | 丼飯 | food/R26.jpg | store/R26.jpg | menu/R26/（1.jpg、2.jpg…）
+R27 | 丸舢拉麵 | 日式料理 | 雞貝鹽拉麵 | food/R27.jpg | store/R27.jpg | menu/R27/（1.jpg、2.jpg…）
+R28 | Power Beef 日式烤牛肉飯小酒館 | 日式料理 | 招牌烤牛肉丼 | food/R28.jpg | store/R28.jpg | menu/R28/（1.jpg、2.jpg…）
+R29 | I'M PASTA 光華店 | 義式料理 | 義大利麵 | food/R29.jpg | store/R29.jpg | menu/R29/（1.jpg、2.jpg…）
+R30 | 雲之泰雲南泰國料理 | 異國料理 | 雲南泰式合菜 | food/R30.jpg | store/R30.jpg | menu/R30/（1.jpg、2.jpg…）
+R31 | 來碗laksa | 異國料理 | 叻沙 | food/R31.jpg | store/R31.jpg | menu/R31/（1.jpg、2.jpg…）
+R32 | 松滿樓 | 中式合菜 | 炒菜合菜 | food/R32.jpg | store/R32.jpg | menu/R32/（1.jpg、2.jpg…）
+R33 | 東雅小館 | 中式合菜 | 家常菜 | food/R33.jpg | store/R33.jpg | menu/R33/（1.jpg、2.jpg…）
+R34 | 特有種商行 | 飯類 | 甜醬油老公叉燒飯（小） | food/R34.jpg | store/R34.jpg | menu/R34/（1.jpg、2.jpg…）
+R35 | 興波咖啡旗艦店 | 咖啡 | 抹茶卷 | food/R35.jpg | store/R35.jpg | menu/R35/（1.jpg、2.jpg…）
+R36 | PAPER ST. COFFEE | 咖啡 | 鹽法國 | food/R36.jpg | store/R36.jpg | menu/R36/（1.jpg、2.jpg…）
+R37 | 德佈 Debut Cafe | 咖啡 | 白蘭地黑糖布丁 | food/R37.jpg | store/R37.jpg | menu/R37/（1.jpg、2.jpg…）
+R38 | GinGin Coffee Company | 咖啡 | 豬排三明治 | food/R38.jpg | store/R38.jpg | menu/R38/（1.jpg、2.jpg…）
+
+說明
+・餐點照：美食滑卡的大圖、列表與喜歡清單的縮圖、推薦頁頂端。建議橫式 4:3、寬 800 px 以上、單張小於 500 KB。
+・店面照：店家詳情頁頂端、總覽「店家」檢視的縮圖。沒有店面照時，會改用餐點照；兩者都沒有就用色塊。
+・使用者在 App 裡自己新增的店家，照片是使用者上傳的，不走這個資料夾。
+・直接用瀏覽器開 index.html 就能看；如果想上傳到網站，整個資料夾一起傳即可。
+・使用網路上的圖片前，請確認有授權（自己拍的、店家同意、或可自由使用的授權），並在需要時標註來源。

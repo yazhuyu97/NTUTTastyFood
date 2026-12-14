@@ -1,0 +1,14 @@
+北科覓食 專案資料夾
+
+index.html        主頁面，用瀏覽器開啟即可
+css/style.css     樣式
+js/data.js        店家與評分資料
+js/photos.js      店家照片設定（路徑與命名規則寫在檔案開頭）
+js/app.js         主程式
+assets/images/    照片放這裡
+  food/R01.jpg      餐點照
+  store/R01.jpg     店面照
+  menu/R01/1.jpg    菜單照（1、2、3…）
+assets/照片對照表.txt   店家編號與店名、檔名的完整對照
+
+放法：照片放進對應資料夾、依編號命名，重新整理頁面就會自動顯示。
